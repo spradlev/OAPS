@@ -11,8 +11,7 @@ it is disclosed to audiences, and whether it remains accessible after
 re-encoding or redistribution.
 
 The public technical repository contains specifications, schemas, validators,
-examples, and governance resources. It must not contain unpublished
-*First Monday* manuscript prose.
+examples, and governance resources. 
 
 ## Validate the examples
 
