@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use OAPS, please cite the tagged release and the frozen May 2026 founding manifesto."
+title: "Open Archival Provenance Standard (OAPS)"
+version: "1.0.0-draft"
+date-released: "2026-12-24"
+type: software
+abstract: >
+  OAPS is an open, platform-agnostic archival provenance framework designed to
+  complement cryptographic origin signing with deterministic file naming,
+  machine-readable manifest audit logs, human-facing Provenance Seals, and
+  outcome-based accessibility rubrics. The repository preserves the frozen
+  May 2026 founding manifesto alongside technical specifications, schemas,
+  validators, and companion replication artifacts.
+authors:
+  - family-names: "Spradlin"
+    given-names: "Levon"
+    alias: "ROLE-MAINTAIN-01"
+repository-code: "https://github.com/spradlev/OAPS"
+url: "https://github.com/spradlev/OAPS"
+keywords:
+  - digital preservation
+  - content provenance
+  - archival standards
+  - accessibility
+  - open metadata
+license: "CC-BY-4.0"
+references:
+  - type: unpublished
+    title: "The Open Archival Provenance Standard (OAPS): A Manifesto for Digital Integrity"
+    authors:
+      - family-names: "Spradlin"
+        given-names: "Levon"
+    year: 2026
+    month: 5
+    notes: "Frozen founding baseline archived verbatim in white-paper/OAPS_Manifesto_May2026.md; see RECONCILIATION.md."

@@ -1,0 +1,86 @@
+{
+  "manifest_version": "1.1.0",
+  "package_naming": {
+    "separator": "_",
+    "filename_tokens": [
+      "20261224",
+      "SEC6-B01",
+      "SpeechVideo",
+      "v1.1.0",
+      "Enhanced"
+    ]
+  },
+  "asset": {
+    "filename": "20261224_SEC6-B01_SpeechVideo_v1.1.0_Enhanced.mp4",
+    "media_type": "video",
+    "sha256": "123456789012345678901234567890123456789012345678901234567890d403",
+    "duration_seconds": 82.4,
+    "dimensions_px": {
+      "width": 1920,
+      "height": 1080
+    },
+    "technical_profile": {
+      "container": "MP4",
+      "video_codec": "H.264",
+      "frame_rate_fps": 25,
+      "audio_track": true
+    },
+    "processing_steps": [
+      {
+        "step_id": "loudnorm-measure",
+        "operation": "FFmpeg loudnorm first pass: measure integrated loudness and true peak; no output render.",
+        "processing_type": "non-ML",
+        "model_version": null,
+        "input_sha256": "333333333333333333333333333333333333333333333333333333333333d403",
+        "output_sha256": "ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccd403",
+        "operator_role_id": "ROLE-MASTERING"
+      },
+      {
+        "step_id": "loudnorm-render",
+        "operation": "FFmpeg loudnorm second pass using measured values; render audio and copy video with -c:v copy.",
+        "processing_type": "non-ML",
+        "model_version": null,
+        "input_sha256": "ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccd403",
+        "output_sha256": "123456789012345678901234567890123456789012345678901234567890d403",
+        "operator_role_id": "ROLE-MASTERING"
+      }
+    ],
+    "c2pa": {
+      "post_edit_status": "broken_by_edit",
+      "note": "The post-edit C2PA status is broken_by_edit; provenance is recorded in this manifest."
+    },
+    "sidecars": [
+      {
+        "path": "20261224_SEC6-B01_SpeechVideo_v1.1.0_Enhanced.en.vtt",
+        "media_type": "text/vtt"
+      },
+      {
+        "path": "20261224_SEC6-B01_SpeechVideo_v1.1.0_Enhanced_desc.txt",
+        "media_type": "text/plain"
+      }
+    ]
+  },
+  "w3c_prov_mapping_hints": {
+    "agent_role_ids": [
+      "ROLE-MASTERING"
+    ]
+  },
+  "rubric_checks": [
+    {
+      "check_id": "OAPS-1.1",
+      "result": "pass"
+    },
+    {
+      "check_id": "OAPS-1.2",
+      "result": "pass"
+    },
+    {
+      "check_id": "OAPS-1.3",
+      "result": "pass"
+    },
+    {
+      "check_id": "OAPS-1.4",
+      "result": "pass"
+    }
+  ]
+}

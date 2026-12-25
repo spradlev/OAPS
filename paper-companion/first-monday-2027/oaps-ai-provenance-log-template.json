@@ -1,0 +1,51 @@
+{
+  "standard": "Open Archival Provenance Standard (OAPS)",
+  "log_schema": "oaps-ai-provenance-log/1.0",
+  "schema_version": "1.0.0-draft",
+  "log_filename": "",
+  "project_id": "",
+  "manuscript_title": "",
+  "target_venue": "",
+  "author_role_id": "",
+  "log_status": "open",
+  "log_opened_at": "",
+  "log_closed_at": null,
+  "privacy_mode": "pseudonymous_role_ids_only",
+  "data_boundary_policy": {
+    "confidential_or_unpublished_uploads_permitted": false,
+    "third_party_copyrighted_fulltext_uploads_permitted": false,
+    "synthetic_primary_evidence_permitted": false
+  },
+  "entries": [
+    {
+      "entry_id": "ai-001",
+      "logged_at": "",
+      "operator_role_id": "",
+      "section_or_artifact_affected": "",
+      "task_category": "",
+      "tool_name": "",
+      "tool_provider": "",
+      "model_name": "",
+      "model_version_or_snapshot": null,
+      "model_weights_identifier": null,
+      "exposure_scope": "",
+      "confidential_data_included": false,
+      "input_summary": "",
+      "input_ref_or_sha256": null,
+      "prompt_or_instruction_summary": "",
+      "output_artifact_ref_or_sha256": null,
+      "decision_rationale": "",
+      "disposition": "",
+      "human_verification": {
+        "required": true,
+        "verified_by_role_id": "",
+        "verified_at": null,
+        "verification_method": "",
+        "primary_sources_or_tests_checked": [],
+        "outcome": "indeterminate",
+        "corrections_or_limitations_note": null
+      },
+      "manuscript_disclosure_included": true
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+APPENDIX B: OAPS-1.1 TO OAPS-1.4 ARCHIVAL PROVENANCE AUDIT CHECKLIST
+==============================================================================
+
+Standard:    Open Archival Provenance Standard (OAPS), Schema v1.1.0-draft
+Asset File:  _____________________________________________________________
+Manifest ID: _____________________________________________________________
+Tier:        [ ] Native   [ ] Enhanced   [ ] Reconstructed
+Media Type:  [ ] audio    [ ] video      [ ] image
+Auditor ID:  ROLE-_____________________  Date (UTC): ____-__-__T__:__:__Z
+
+Instructions:
+Check [x] when verified and enter one controlled outcome per rubric item:
+passed | failed | indeterminate | not_applicable.
+Any "failed" or "indeterminate" outcome REQUIRES a written note. Do not force
+binary pass/fail calls where evidence or trust status is incomplete.
+
+------------------------------------------------------------------------------
+OAPS-1.1: SOURCE FIDELITY
+------------------------------------------------------------------------------
+[ ] OAPS-1.1-C1: Unaltered Native master retained separately in vault storage.
+[ ] OAPS-1.1-C2: SHA-256 digest of Native master matches checksums.sha256.
+[ ] OAPS-1.1-C3: Filename follows YYYYMMDD_ProjectID_AssetType_vX.Y.Z_Status.
+[ ] OAPS-1.1-C4: Processing steps chain input_sha256 to output_sha256 cleanly.
+[ ] OAPS-1.1-C5: (Reconstructed images) diff_mask_sidecar isolates fill area.
+Outcome:  passed | failed | indeterminate | not_applicable
+Evidence: ________________________________________________________________
+Note:     ________________________________________________________________
+
+------------------------------------------------------------------------------
+OAPS-1.2: METADATA INTEGRITY
+------------------------------------------------------------------------------
+[ ] OAPS-1.2-C1: Manifest passes the 1.1.0 schema with no errors.
+[ ] OAPS-1.2-C2: Steps log tool/version, settings, time, role, and rationale.
+[ ] OAPS-1.2-C3: ML steps log model_weights_identifier; non-ML steps use null.
+[ ] OAPS-1.2-C4: Upstream C2PA status, validators, consensus, omission logged.
+[ ] OAPS-1.2-C5: human_verification records scope, role_id, UTC time, outcome.
+[ ] OAPS-1.2-C6: Pseudonymous ROLE-* IDs used where creator privacy matters.
+Outcome:  passed | failed | indeterminate | not_applicable
+Evidence: ________________________________________________________________
+Note:     ________________________________________________________________
+
+------------------------------------------------------------------------------
+OAPS-1.3: DOCUMENTED DISCLOSURE
+------------------------------------------------------------------------------
+[ ] OAPS-1.3-C1: provenance_seal.tier & seal_id match package_naming suffix.
+[ ] OAPS-1.3-C2: plain_language_disclosure states edits & evidentiary limits.
+[ ] OAPS-1.3-C3: Visual Seal placed in non-overlapping margin or lower-third.
+[ ] OAPS-1.3-C4: Embedded tags written with BWF MetaEdit and ExifTool XMP.
+[ ] OAPS-1.3-C5: Seal survival verified across every listed delivery format.
+Outcome:  passed | failed | indeterminate | not_applicable
+Evidence: ________________________________________________________________
+Note:     ________________________________________________________________
+
+------------------------------------------------------------------------------
+OAPS-1.4: ACCESSIBILITY COMPATIBILITY
+------------------------------------------------------------------------------
+[ ] OAPS-1.4-C1: Audio/video keeps clear speech specs (-1.0 dBTP headroom).
+[ ] OAPS-1.4-C2: Caption/transcription import succeeded; WebVTT carries tier.
+[ ] OAPS-1.4-C3: Visual Seal text duplicated in XMP & _desc.txt sidecar.
+[ ] OAPS-1.4-C4: Visual Seal meets WCAG 2.2 SC 1.4.3 (>= 4.5:1 normal text).
+[ ] OAPS-1.4-C5: Screen-reader/keyboard check confirms non-visual parity.
+Outcome:  passed | failed | indeterminate | not_applicable
+Evidence: ________________________________________________________________
+Note:     ________________________________________________________________
+
+------------------------------------------------------------------------------
+RELEASE DISPOSITION & SIGN-OFF
+------------------------------------------------------------------------------
+Overall Package Decision:  [ ] Release   [ ] Hold / Remediate   [ ] Restrict
+Final Approver Role ID: ROLE-___________________  Date: ____-__-__T__:__:__Z

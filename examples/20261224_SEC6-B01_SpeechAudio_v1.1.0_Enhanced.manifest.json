@@ -1,0 +1,69 @@
+{
+  "manifest_version": "1.1.0",
+  "package_naming": {
+    "separator": "_",
+    "filename_tokens": [
+      "20261224",
+      "SEC6-B01",
+      "SpeechAudio",
+      "v1.1.0",
+      "Enhanced"
+    ]
+  },
+  "asset": {
+    "filename": "20261224_SEC6-B01_SpeechAudio_v1.1.0_Enhanced.wav",
+    "media_type": "audio",
+    "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaad403",
+    "duration_seconds": 82.4,
+    "technical_profile": {
+      "container": "WAVE",
+      "audio_codec": "PCM",
+      "sample_rate_hz": 48000,
+      "channels": 2
+    },
+    "processing_steps": [
+      {
+        "step_id": "audio-normalization",
+        "operation": "Two-pass loudness normalization with FFmpeg loudnorm; measured, then rendered to PCM.",
+        "processing_type": "non-ML",
+        "model_version": null,
+        "input_sha256": "111111111111111111111111111111111111111111111111111111111111d403",
+        "output_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaad403",
+        "operator_role_id": "ROLE-MASTERING"
+      }
+    ],
+    "c2pa": {
+      "post_edit_status": "broken_by_edit",
+      "note": "The source assertion no longer verifies after audio normalization."
+    },
+    "sidecars": [
+      {
+        "path": "20261224_SEC6-B01_SpeechAudio_v1.1.0_Enhanced_desc.txt",
+        "media_type": "text/plain"
+      }
+    ]
+  },
+  "w3c_prov_mapping_hints": {
+    "agent_role_ids": [
+      "ROLE-MASTERING"
+    ]
+  },
+  "rubric_checks": [
+    {
+      "check_id": "OAPS-1.1",
+      "result": "pass"
+    },
+    {
+      "check_id": "OAPS-1.2",
+      "result": "pass"
+    },
+    {
+      "check_id": "OAPS-1.3",
+      "result": "pass"
+    },
+    {
+      "check_id": "OAPS-1.4",
+      "result": "pass"
+    }
+  ]
+}

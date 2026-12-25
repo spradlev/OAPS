@@ -1,0 +1,6 @@
+OAPS PROVENANCE
+Tier: Archival Enhanced
+Disclosure: Audio was loudness-normalized in two passes; video stream was copied.
+Post-edit C2PA status: broken_by_edit
+Captions: 20261224_SEC6-B01_SpeechVideo_v1.1.0_Enhanced.en.vtt
+See the companion manifest for processing details and SHA-256 chain.

@@ -1,0 +1,5 @@
+OAPS PROVENANCE
+Tier: Archival Enhanced
+Disclosure: Audio was loudness-normalized; source content was not generatively reconstructed.
+Post-edit C2PA status: broken_by_edit
+See the companion manifest for processing details and SHA-256 chain.
