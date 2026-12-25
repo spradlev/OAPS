@@ -1,0 +1,4 @@
+OAPS PROVENANCE
+Manifest: [relative path or identifier]
+Post-edit C2PA status: [intact | broken_by_edit | not_present | unknown]
+SHA-256: [64-character digest]

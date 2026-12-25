@@ -1,0 +1,22 @@
+name: OAPS manifest verification
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Install validator dependency
+        run: python3 -m pip install -r requirements.txt
+      - name: Verify example manifests
+        run: >-
+          python3 validators/oaps_verify.py
+          --schema schemas/oaps-manifest-1.1.0.schema.json
+          --no-disk
+          examples/*.manifest.json

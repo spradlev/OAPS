@@ -1,0 +1,5 @@
+OAPS PROVENANCE
+Tier: Archival Reconstructed
+Disclosure: Illustrative image includes a reconstructed region; consult the manifest for method and limitations.
+Post-edit C2PA status: not_present
+See the companion manifest for provenance details.

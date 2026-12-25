@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title description">
+  <title id="title">OAPS provenance seal</title>
+  <desc id="description">Monochrome circular provenance seal template.</desc>
+  <circle cx="120" cy="120" r="108" fill="none" stroke="#000" stroke-width="4"/>
+  <circle cx="120" cy="120" r="82" fill="none" stroke="#000" stroke-width="2"/>
+  <text x="120" y="106" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#000">OAPS</text>
+  <text x="120" y="137" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#000">PROVENANCE</text>
+  <text x="120" y="162" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#000">SEE MANIFEST</text>
+</svg>
