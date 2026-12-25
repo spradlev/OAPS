@@ -1,8 +1,7 @@
 # Contributing
 
 Contributions to specifications, schemas, validators, examples, and
-accessibility resources are welcome. Do not submit unpublished *First Monday*
-manuscript prose to this public repository.
+accessibility resources are welcome. 
 
 ## Email and plain-text contributions
 
